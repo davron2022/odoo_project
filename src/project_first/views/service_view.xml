@@ -1,0 +1,66 @@
+<!--<odoo>-->
+<!--    &lt;!&ndash; Action &ndash;&gt;-->
+<!--    <record id="action_service" model="ir.actions.act_window">-->
+<!--        <field name="name">Services</field>-->
+<!--        <field name="res_model">project_first.service</field>-->
+<!--        <field name="view_mode">list,form</field>-->
+<!--        <field name="help" type="html">-->
+<!--            <p>-->
+<!--                Bu yerda siz yangi <b>Service</b> qo'shishingiz mumkin.-->
+<!--            </p>-->
+<!--        </field>-->
+<!--    </record>-->
+
+<!--    &lt;!&ndash; Menu &ndash;&gt;-->
+<!--    <menuitem id="menu_service_root"-->
+<!--              name="Service Management"-->
+<!--              sequence="10"/>-->
+
+<!--    <menuitem id="menu_service"-->
+<!--              name="Services"-->
+<!--              parent="menu_service_root"-->
+<!--              action="action_service"-->
+<!--              sequence="20"/>-->
+
+<!--    &lt;!&ndash; List View &ndash;&gt;-->
+<!--    <record id="view_service_list" model="ir.ui.view">-->
+<!--        <field name="name">project_first.service.list</field>-->
+<!--        <field name="model">project_first.service</field>-->
+<!--        <field name="arch" type="xml">-->
+<!--            <list>-->
+<!--                <field name="name"/>-->
+<!--                <field name="code"/>-->
+<!--                <field name="is_active"/>-->
+<!--                <field name="address"/>-->
+<!--                <field name="phone"/>-->
+<!--                <field name="email"/>-->
+<!--                <field name="manager_name"/>-->
+<!--                <field name="capacity_per_day"/>-->
+<!--            </list>-->
+<!--        </field>-->
+<!--    </record>-->
+
+<!--    &lt;!&ndash; Form View &ndash;&gt;-->
+<!--    <record id="view_service_form" model="ir.ui.view">-->
+<!--        <field name="name">project_first.service.form</field>-->
+<!--        <field name="model">project_first.service</field>-->
+<!--        <field name="arch" type="xml">-->
+<!--            <form>-->
+<!--                <sheet>-->
+<!--                    <group>-->
+<!--                        <field name="name"/>-->
+<!--                        <field name="code"/>-->
+<!--                        <field name="is_active"/>-->
+<!--                        <field name="address"/>-->
+<!--                        <field name="latitude"/>-->
+<!--                        <field name="longitude"/>-->
+<!--                        <field name="phone"/>-->
+<!--                        <field name="email"/>-->
+<!--                        <field name="manager_name"/>-->
+<!--                        <field name="capacity_per_day"/>-->
+<!--                    </group>-->
+<!--                </sheet>-->
+<!--            </form>-->
+<!--        </field>-->
+<!--    </record>-->
+<!--</odoo>-->

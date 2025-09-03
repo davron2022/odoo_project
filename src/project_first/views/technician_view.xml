@@ -1,0 +1,53 @@
+<odoo>
+
+    <record id="action_project_first_technician" model="ir.actions.act_window">
+        <field name="name">Technician</field>
+        <field name="res_model">project_first.technician</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_project_first_technician"
+              name="Technicians"
+              parent="menu_project_first_root"
+              action="action_project_first_technician"
+              sequence="30"/>
+
+    <record id="view_project_first_technician_tree" model="ir.ui.view">
+        <field name="name">project.first.technician.list</field>
+        <field name="model">project_first.technician</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="code"/>
+                <field name="phone_number"/>
+                <field name="email"/>
+                <field name="specialty"/>
+                <field name="hire_date"/>
+                <field name="is_active"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_project_first_technician_form" model="ir.ui.view">
+        <field name="name">project.first.technician.form</field>
+        <field name="model">project_first.technician</field>
+        <field name="arch" type="xml">
+            <form string="Technician">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                                            <field name="center_id" options="{'no_create': False}"/>
+
+                <field name="code"/>
+                <field name="phone_number"/>
+                <field name="email"/>
+                <field name="specialty"/>
+                <field name="hire_date"/>
+                <field name="is_active"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+</odoo>

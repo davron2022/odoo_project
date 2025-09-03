@@ -1,0 +1,13 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_project_first_product,access_project_first_product,model_project_first_product,,1,1,1,1
+access_project_first_country_user,access.project.first.country.user,model_project_first_country,base.group_user,1,1,1,1
+access_project_first_state_user,access.project_first.state.user,model_project_first_state,base.group_user,1,1,1,1
+access_project_first_district,access.project.first.district,model_project_first_district,base.group_user,1,1,1,1
+access_project_first_technician,access.project.first.technician,model_project_first_technician,base.group_user,1,1,1,1
+access_project_first_order,access.project.first.order,model_project_first_order,base.group_user,1,1,1,1
+access_project_first_order_line,access.project.first.order_line,model_project_first_order_line,base.group_user,1,1,1,1
+access_project_first_part,access.project.first.part,model_project_first_part,base.group_user,1,1,1,1
+access_project_first_customer,access.project.first.customer,model_project_first_customer,base.group_user,1,1,1,1
+access_project_first_payment,access.project.first.payment,model_project_first_payment,base.group_user,1,1,1,1
+access_project_first_order_rating,access.project.first.order_rating,model_project_first_order_rating,base.group_user,1,1,1,1
+access_project_first_center,access.project.first.center,model_project_first_center,base.group_user,1,1,1,1

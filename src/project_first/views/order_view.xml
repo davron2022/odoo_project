@@ -1,0 +1,47 @@
+<odoo>
+
+    <record id="action_project_first_order" model="ir.actions.act_window">
+        <field name="name">Order</field>
+        <field name="res_model">project_first.order</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_project_first_order"
+              name="Orders"
+              parent="menu_project_first_root"
+              action="action_project_first_order"
+              sequence="30"/>
+
+    <record id="view_project_first_order_tree" model="ir.ui.view">
+        <field name="name">project.first.order.list</field>
+        <field name="model">project_first.order</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="description"/>
+                <field name="discount_amount"/>
+
+            </list>
+        </field>
+    </record>
+
+    <record id="view_project_first_order_form" model="ir.ui.view">
+        <field name="name">project.first.order.form</field>
+        <field name="model">project_first.order</field>
+        <field name="arch" type="xml">
+            <form string="Order">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="description"/>
+                        <field name="discount_amount"/>
+                        <field name="state"/>
+                    <field name="center_id" options="{'no_create': False}"/>
+
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+</odoo>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Action -->
+    <record id="action_project_first_country" model="ir.actions.act_window">
+        <field name="name">Country</field>
+        <field name="res_model">project_first.country</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <!-- Menu -->
+    <menuitem id="menu_project_first_root"
+              name="Project First"
+              sequence="10"/>
+
+    <menuitem id="menu_project_first_country"
+              name="Countries"
+              parent="menu_project_first_root"
+              action="action_project_first_country"
+              sequence="20"/>
+
+    <!-- List View -->
+    <record id="view_project_first_country_list" model="ir.ui.view">
+        <field name="name">project.first.country.list</field>
+        <field name="model">project_first.country</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="code"/>
+                <field name="phone_code"/>
+                <field name="is_active"/>
+            </list>
+        </field>
+    </record>
+
+    <!-- Form View -->
+    <record id="view_project_first_country_form" model="ir.ui.view">
+        <field name="name">project.first.country.form</field>
+        <field name="model">project_first.country</field>
+        <field name="arch" type="xml">
+            <form string="Country">
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="code"/>
+                        <field name="phone_code"/>
+                        <field name="is_active"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>

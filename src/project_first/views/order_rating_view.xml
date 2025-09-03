@@ -1,0 +1,46 @@
+<odoo>
+
+    <record id="action_project_first_order_rating" model="ir.actions.act_window">
+        <field name="name">OrderRating</field>
+        <field name="res_model">project_first.order_rating</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <menuitem id="menu_project_first_order_rating"
+              name="OrderRatings"
+              parent="menu_project_first_root"
+              action="action_project_first_order_rating"
+              sequence="30"/>
+
+    <record id="view_project_first_order_rating_tree" model="ir.ui.view">
+        <field name="name">project.first.order_rating.list</field>
+        <field name="model">project_first.order_rating</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="score"/>
+                <field name="comment"/>
+                <field name="rating_date"/>
+
+            </list>
+        </field>
+    </record>
+
+    <record id="view_project_first_order_rating_form" model="ir.ui.view">
+        <field name="name">project.first.order_rating.form</field>
+        <field name="model">project_first.order_rating</field>
+        <field name="arch" type="xml">
+            <form string="Order">
+                <sheet>
+                    <group>
+                        <field name="score"/>
+                        <field name="comment"/>
+                        <field name="rating_date"/>
+                        <field name="center_id" options="{'no_create': False}"/>
+
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+</odoo>
